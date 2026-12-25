@@ -1,0 +1,27 @@
+{
+  "name": "Stories of the Sea Wind",
+  "short_name": "Sea Wind",
+  "description": "A single-player 17th-century Caribbean naval RPG in development.",
+  "start_url": "../../index.html",
+  "scope": "../../",
+  "display": "browser",
+  "background_color": "#0b151b",
+  "theme_color": "#0b151b",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
